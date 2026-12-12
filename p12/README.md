@@ -33,4 +33,5 @@ palindrom, Hanoi 3 cakram 7 langkah, 27 di indeks 4, 30 tidak ada.
 Folder `p12` di repository `pt-NPM` berisi `lab_rekursi.cpp`. Lihat Modul Pertemuan 12 bagian E.
 
 ## Deklarasi AI
-saya tidak pake AI
+saya tidak pake AI.
+<!--  -->
